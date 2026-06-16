@@ -7,7 +7,7 @@ This project was developed for the Final Semester Exam (UAS) of the **Digital Co
 ## 📌 Project Overview
 This project implements black-box system identification on a physical DC Motor. System excitation is performed using a **PRBS (Pseudo-Random Binary Sequence)** signal to ensure all system dynamics modes are excited (*persistent excitation*). The parameters of an Orde-3 discrete transfer function model are identified and validated using two main approaches:
 1. **Recursive Least Squares (RLS)** to estimate an **ARX Orde-3 Model**.
-2. **Output Error Filtered/Compensated (OEFC)** using a manually coded **Parameter Adaptation Algorithm (PAA)** with an explicit Landau stability compensator.
+2. **Output Error with Fixed Compensated (OEFC)** using a manually coded **Parameter Adaptation Algorithm (PAA)** with an explicit Landau stability compensator.
 
 ---
 
